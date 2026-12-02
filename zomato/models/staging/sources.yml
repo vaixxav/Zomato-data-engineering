@@ -1,0 +1,21 @@
+version: 2
+
+sources:
+  - name: raw
+    database: ZOMATO
+    schema: RAW
+    tables:
+      - name: restaurants
+        description: "This table contains information about restaurants, including their names, locations, cuisines, and ratings."
+      - name: users
+        description: "This table contains information about users, including their names, locations, and preferences."
+      - name: food
+        description: "This table contains information about food items, including their names, descriptions, and prices."
+      - name: menu
+        description: "This table contains information about menus, including the items available at each restaurant and their prices."
+      - name: orders
+        description: "This table contains information about orders, including the items ordered, the restaurant they were ordered from, and the user who placed the order."
+      - name: order_items
+        description: "This table contains information about the items included in each order, including the quantity and price of each item."
+      - name: reviews
+        description: "This table contains information about reviews, including the ratings and comments left by users for each restaurant."

@@ -1,0 +1,44 @@
+# Credentials
+creds
+creds.*
+.env
+.env.*
+!.env.example
+profiles.yml
+secrets.toml
+*.pem
+*.p8
+*.key
+
+# Virtual environment
+.venv/
+venv/
+
+# VS Code
+.vscode/
+
+# Python
+__pycache__/
+*.pyc
+
+# Airflow
+airflow/logs/
+airflow.db
+airflow.cfg
+*.pid
+
+# Logs
+logs/
+*.log
+
+# dbt
+target/
+dbt_packages/
+.user.yml
+
+# Datasets
+data/
+
+# AI embeddings
+*.parquet
+*.pkl

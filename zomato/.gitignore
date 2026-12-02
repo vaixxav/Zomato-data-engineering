@@ -1,0 +1,34 @@
+# API keys and credentials
+.env
+.env.*
+!.env.example
+profiles.yml
+secrets.toml
+*.pem
+*.p8
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# dbt generated files
+target/
+dbt_packages/
+logs/
+
+# Generated data and embeddings
+*.parquet
+*.csv
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
